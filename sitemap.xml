@@ -855,4 +855,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
 </url>
+  <url>
+    <loc>https://xn--95qv8dfxj.cn/articles/dongji-buguang-rizhuo/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xn--95qv8dfxj.cn/articles/huanxin-ceta-xuanliu/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xn--95qv8dfxj.cn/articles/jiajian-yuanyin/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
